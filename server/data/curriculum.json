@@ -1,0 +1,810 @@
+[
+  {
+    "id": "au-cur-1",
+    "title": "Bachelor of Pharmacy",
+    "year": "2026",
+    "category": "Regulations",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/ezkujb4A2WfrXRayWI83r1FZGnNs0lue6T3BcOkI.pdf"
+  },
+  {
+    "id": "au-cur-2",
+    "title": "Bachelor of Business Administration",
+    "year": "2026",
+    "category": "Regulations",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/MAvZuDCVJbaCKdNQn4y7npGWAp5Uy0EhOxgT8p9i.pdf"
+  },
+  {
+    "id": "au-cur-3",
+    "title": "Bachelor of Computer Applications",
+    "year": "2026",
+    "category": "Regulations",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/lVeaAzspshQ9O6XpPgeQRul7r40iPMJLQxfNPGHS.pdf"
+  },
+  {
+    "id": "au-cur-4",
+    "title": "Master of Business Administration",
+    "year": "2026",
+    "category": "Regulations",
+    "level": "PG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/3WRCyrFJF8WCUhPHNx29DWSHyxfoSDE97uul3A4S.pdf"
+  },
+  {
+    "id": "au-cur-5",
+    "title": "Master of Science in Real Estate Valuation",
+    "year": "2026",
+    "category": "Regulations",
+    "level": "PG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/mDtIHfueN5y4T1BYgrYDdUMdr0k4CFYiontYIXfc.pdf"
+  },
+  {
+    "id": "au-cur-6",
+    "title": "Bachelor of Pharmacy",
+    "year": "2026",
+    "category": "Curriculums",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/euNWbaLrVkFHiQ4D2R0Ij9D6fg259TDAEawcWX7K.pdf"
+  },
+  {
+    "id": "au-cur-7",
+    "title": "Bachelor of Computer Applications",
+    "year": "2026",
+    "category": "Curriculums",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/uBqwGz2mNj5ieD4WE2dHAZRWaRS2Adbiq137KyK4.pdf"
+  },
+  {
+    "id": "au-cur-8",
+    "title": "Bachelor of Business Administration - Health Care Management in knowledge partnership with Red Varsity",
+    "year": "2026",
+    "category": "Curriculums",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/4ww8pZCmkcBJbdEbUdzsV923SRKB5DKTC8RzZyzO.pdf"
+  },
+  {
+    "id": "au-cur-9",
+    "title": "Bachelor of Business Administration - FinTech in knowledge partnership with EY",
+    "year": "2026",
+    "category": "Curriculums",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/bmhX6UH3EWKFA5kimQjp3PWWCxKcPTgGCsDQL42Q.pdf"
+  },
+  {
+    "id": "au-cur-10",
+    "title": "Bachelor of Business Administration - Global Finance in knowledge partnership with PWC",
+    "year": "2026",
+    "category": "Curriculums",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/vY8cLvwrC4erIPZZOhRIUUq6lCObomuvvFwSrmay.pdf"
+  },
+  {
+    "id": "au-cur-11",
+    "title": "Bachelor of Business Administration - Business Analytics in knowledge partnership with KPMG",
+    "year": "2026",
+    "category": "Curriculums",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/o8b8E34ybBFlfZZ9IdkqnQQDO5LkeE9oCCwb5wuu.pdf"
+  },
+  {
+    "id": "au-cur-12",
+    "title": "Bachelor of Business Administration - GEN in knowledge partnership with Deloitte",
+    "year": "2026",
+    "category": "Curriculums",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/qpISv4OfzDycqhj8l9iwyXeH8wB9517WemMKNDBJ.pdf"
+  },
+  {
+    "id": "au-cur-13",
+    "title": "Master of Technology - Artificial Intelligence - Data Science",
+    "year": "2026",
+    "category": "Curriculums",
+    "level": "PG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/5DEyKXWD5uDzIE7lR3o1fqspwYPmvnUOwA8BiQEd.pdf"
+  },
+  {
+    "id": "au-cur-14",
+    "title": "Master of Business Administration - Executive",
+    "year": "2026",
+    "category": "Curriculums",
+    "level": "PG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/LQKggzREXi780GqWbbImdkGQz5qKtMZ7L8U1vaNu.pdf"
+  },
+  {
+    "id": "au-cur-15",
+    "title": "Master of Business Administration - Health Care Management in knowledge partnership with Red Varsity",
+    "year": "2026",
+    "category": "Curriculums",
+    "level": "PG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/4YueDSUNam0CDmNLR3rD2mduufFBkB4Q4eMPDea5.pdf"
+  },
+  {
+    "id": "au-cur-16",
+    "title": "Master of Business Administration - FinTech in knowledge partnership with EY",
+    "year": "2026",
+    "category": "Curriculums",
+    "level": "PG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/ELMqs5UUVPnm4TUjh43s0Ux8CtA4WFt0QHV379gP.pdf"
+  },
+  {
+    "id": "au-cur-17",
+    "title": "Master of Business Administration - Global Finance in knowledge partnership with PWC",
+    "year": "2026",
+    "category": "Curriculums",
+    "level": "PG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/mMLL6VNKxjOjD6YJRjrCuPnYoZZdAYgkVqfxVqr7.pdf"
+  },
+  {
+    "id": "au-cur-18",
+    "title": "Master of Business Administration - Business Analytics in knowledge partnership with KPMG",
+    "year": "2026",
+    "category": "Curriculums",
+    "level": "PG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/1uIHbA1PxyTZda5My8bim2ii71yJ968feYCWNXzh.pdf"
+  },
+  {
+    "id": "au-cur-19",
+    "title": "Master of Business Administration - GEN in knowledge partnership with Deloitte",
+    "year": "2026",
+    "category": "Curriculums",
+    "level": "PG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/3gyN8tjku3RW43xEeX4CVIl3DKlGUgnOvLWbktqV.pdf"
+  },
+  {
+    "id": "au-cur-20",
+    "title": "Master of Science in Real Estate Valuation",
+    "year": "2026",
+    "category": "Curriculums",
+    "level": "PG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/xnQCyv1MWsksfgu4yQHEhTVyisUTeVwYulECwcfv.pdf"
+  },
+  {
+    "id": "au-cur-21",
+    "title": "Bachelor of Technology",
+    "year": "2025",
+    "category": "Regulations",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/5gAZcN9CQnnM6DLi5bSNRKIpiA2ViTyTXM69y0mY.pdf"
+  },
+  {
+    "id": "au-cur-22",
+    "title": "Bachelor of Pharmacy",
+    "year": "2025",
+    "category": "Regulations",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/2AQ0ph0z1Oiaqgy219SqUhyWfqckjntR6jdHPicF.pdf"
+  },
+  {
+    "id": "au-cur-23",
+    "title": "Doctor of Pharmacy (Pharm D)",
+    "year": "2025",
+    "category": "Regulations",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/U1c5GAlvGs28QH6X1UyzHPIfubjyyIpRIS0m1z8r.pdf"
+  },
+  {
+    "id": "au-cur-24",
+    "title": "Bachelor of Business Administration",
+    "year": "2025",
+    "category": "Regulations",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/WXwdCWzuaNHg413GjTGjJCOajzO75PpCFSyfQlAv.pdf"
+  },
+  {
+    "id": "au-cur-25",
+    "title": "Bachelor of Science",
+    "year": "2025",
+    "category": "Regulations",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/928ZLFm2ZBFelE6ob4rVvY8ehnwFY3V8p5YdsR4z.pdf"
+  },
+  {
+    "id": "au-cur-26",
+    "title": "Master of Technology",
+    "year": "2025",
+    "category": "Regulations",
+    "level": "PG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/LllW6L6IgNxleM4o8wzEdawSyZXgZ7PKzrf9vj8X.pdf"
+  },
+  {
+    "id": "au-cur-27",
+    "title": "Master of Computer Applications",
+    "year": "2025",
+    "category": "Regulations",
+    "level": "PG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/8StZKuW12aJXdgztrocaVnvfwfkyTuqhBiAY55SC.pdf"
+  },
+  {
+    "id": "au-cur-28",
+    "title": "Master of Pharmacy",
+    "year": "2025",
+    "category": "Regulations",
+    "level": "PG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/bvyj8EjujWb6mTP2LhQEYPiX0qmaEnrJXEmwzv7n.pdf"
+  },
+  {
+    "id": "au-cur-29",
+    "title": "Master of Business Administration",
+    "year": "2025",
+    "category": "Regulations",
+    "level": "PG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/2KSM4l8uksc3DkhKKnGEvHDCTooer3dYF6CW2dWe.pdf"
+  },
+  {
+    "id": "au-cur-30",
+    "title": "Master of Science",
+    "year": "2025",
+    "category": "Regulations",
+    "level": "PG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/ZUkExr3CEVlJ3TGaITG46bGlSwXcHB9ZBDxFBfMn.pdf"
+  },
+  {
+    "id": "au-cur-31",
+    "title": "Bachelor of Technology - Agricultural Engineering",
+    "year": "2025",
+    "category": "Curriculums",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/X7UPtkefIOA6TSwZK3zUMyMHxLXrsBKRbwibJd9w.pdf"
+  },
+  {
+    "id": "au-cur-32",
+    "title": "Bachelor of Technology - Artificial Intelligence and Machine Learning",
+    "year": "2025",
+    "category": "Curriculums",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/LhF0w2QZU39qhIFN9wbE48ewIMJTJ9y1TppX6x2G.pdf"
+  },
+  {
+    "id": "au-cur-33",
+    "title": "Bachelor of Technology - Artificial Intelligence and Machine Learning in association with Google Cloud",
+    "year": "2025",
+    "category": "Curriculums",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/Mk3Wo0MHA6fROYdfZB98DMFuaSu1jdp0fEnvd8ra.pdf"
+  },
+  {
+    "id": "au-cur-34",
+    "title": "Bachelor of Technology - Artificial Intelligence and Machine Learning in association with Microsoft",
+    "year": "2025",
+    "category": "Curriculums",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/SOSKkusjbQo9iN9MvzGlr2xC1xMDYQQbyiP83RCN.pdf"
+  },
+  {
+    "id": "au-cur-35",
+    "title": "Bachelor of Technology - Civil Engineering",
+    "year": "2025",
+    "category": "Curriculums",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/pERrXbqty5IOy6MQgSwuG4IsYGBdS4zJ09C3jnyh.pdf"
+  },
+  {
+    "id": "au-cur-36",
+    "title": "Bachelor of Technology - Computer Science and Engineering",
+    "year": "2025",
+    "category": "Curriculums",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/QElCJ8MP5MEO8D6kyUaCHd94qLxzVYfZpIQMMxMF.pdf"
+  },
+  {
+    "id": "au-cur-37",
+    "title": "Bachelor of Technology - Computer Science and Engineering - Data Science in association with Google Cloud",
+    "year": "2025",
+    "category": "Curriculums",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/YHPygpUCYNHq97i3LWSrfv8XD1wNOboXldYPMOrK.pdf"
+  },
+  {
+    "id": "au-cur-38",
+    "title": "Bachelor of Technology - Computer Science and Engineering in association with Google Cloud",
+    "year": "2025",
+    "category": "Curriculums",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/swlywRglG0WfvJ4pLJOHVHOEZ2LrONQYeu1h73Jj.pdf"
+  },
+  {
+    "id": "au-cur-39",
+    "title": "Bachelor of Technology - Computer Science and Engineering in association with SAP",
+    "year": "2025",
+    "category": "Curriculums",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/xT88WPeF17aJfe8TkdEbpGLkRNQylwdvTh1Y3TZQ.pdf"
+  },
+  {
+    "id": "au-cur-40",
+    "title": "Bachelor of Technology - Computer Science and Engineering - Data Science",
+    "year": "2025",
+    "category": "Curriculums",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/OMSYFDoEOHHDBHo4Pp182k3ATYVyqDzQim5HhO4q.pdf"
+  },
+  {
+    "id": "au-cur-41",
+    "title": "Bachelor of Technology - Electrical and Electronics Engineering",
+    "year": "2025",
+    "category": "Curriculums",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/EiyvtMFkCCaoigIxGcmnEyhQwqX2RbKTr1APzaNn.pdf"
+  },
+  {
+    "id": "au-cur-42",
+    "title": "Bachelor of Technology - Electronics and Communication Engineering",
+    "year": "2025",
+    "category": "Curriculums",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/DY7G11xxeZDNv8qr8hc5MNpo9XWDQM1unBqsqEer.pdf"
+  },
+  {
+    "id": "au-cur-43",
+    "title": "Bachelor of Technology - Mechanical Engineering",
+    "year": "2025",
+    "category": "Curriculums",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/zDXIpbIAreKXSF6SZCvHYIpvlUZWOhzCnuVyeMVE.pdf"
+  },
+  {
+    "id": "au-cur-44",
+    "title": "Bachelor of Technology - Mining Engineering",
+    "year": "2025",
+    "category": "Curriculums",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/eWCKYc3amlBbd4rX2fNoKu0nINXtfuVlVhTJ8HZA.pdf"
+  },
+  {
+    "id": "au-cur-45",
+    "title": "Bachelor of Technology - Information Technology",
+    "year": "2025",
+    "category": "Curriculums",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/DRGsFho0det9CpnBmd9Zbcq36UgFFjljEiUAB6Xd.pdf"
+  },
+  {
+    "id": "au-cur-46",
+    "title": "Bachelor of Technology - Petroleum Technology",
+    "year": "2025",
+    "category": "Curriculums",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/Lmek73Inb2Npn1fVOeNR41uPNPN9kPjIHrcDbAnD.pdf"
+  },
+  {
+    "id": "au-cur-47",
+    "title": "Bachelor of Pharmacy",
+    "year": "2025",
+    "category": "Curriculums",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/jDSmAJPs1cYcrRDcZ2e9v2M9IACzKixhQ4XCkJuJ.pdf"
+  },
+  {
+    "id": "au-cur-48",
+    "title": "Doctor of Pharmacy (Pharm D)",
+    "year": "2025",
+    "category": "Curriculums",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/52weuAx539nZKY4rMoWMCV3og8XD2VScEyYlyd7e.pdf"
+  },
+  {
+    "id": "au-cur-49",
+    "title": "Bachelor of Business Administration - Business Analytics in knowledge partnership with KPMG",
+    "year": "2025",
+    "category": "Curriculums",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/RLn2AZhRy8JGaGFslWmFyVN4BailZOKkYWn2VW6u.pdf"
+  },
+  {
+    "id": "au-cur-50",
+    "title": "Bachelor of Business Administration",
+    "year": "2025",
+    "category": "Curriculums",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/ofOnlUUx6oylHDvYmKAxvKQoTYPRvLz88h0TJEWm.pdf"
+  },
+  {
+    "id": "au-cur-51",
+    "title": "Bachelor of Business Administration - Digital Marketing",
+    "year": "2025",
+    "category": "Curriculums",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/Tt7egkIatm9JQvBt0dsNHk51L9ApU632kyXvDPT0.pdf"
+  },
+  {
+    "id": "au-cur-52",
+    "title": "Bachelor of Science - Forensic Science",
+    "year": "2025",
+    "category": "Curriculums",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/a0YaZg4U7waDEMRjQNzvRa0VAyXIdoIOOK7vanTe.pdf"
+  },
+  {
+    "id": "au-cur-53",
+    "title": "Bachelor of Science - Cyber Security and Digital Forensics",
+    "year": "2025",
+    "category": "Curriculums",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/azlDEJVxOnvPW0lUFS6mEVHabaYtR0r0e2QH8UZQ.pdf"
+  },
+  {
+    "id": "au-cur-54",
+    "title": "Master of Technology - Structural Engineering",
+    "year": "2025",
+    "category": "Curriculums",
+    "level": "PG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/c6eVXO1JgtXKZJLa4IUlPMGDwkebAhlp90qNz2jJ.pdf"
+  },
+  {
+    "id": "au-cur-55",
+    "title": "Master of Technology - Computer Science and Engineering",
+    "year": "2025",
+    "category": "Curriculums",
+    "level": "PG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/MJ71ePD2vobu22Om6Vk4YAUXgT53raOOjx6GOcu9.pdf"
+  },
+  {
+    "id": "au-cur-56",
+    "title": "Master of Technology - Energy Science and Technology",
+    "year": "2025",
+    "category": "Curriculums",
+    "level": "PG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/dpBwEdK7LbXTxL4jYxjpAtbTCcSBNKmt98EF9NnV.pdf"
+  },
+  {
+    "id": "au-cur-57",
+    "title": "Master of Technology - Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+    "year": "2025",
+    "category": "Curriculums",
+    "level": "PG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/AfeXaTx4OpSQvAKPMUhzKa5NnYaQFTndLfZv9RvD.pdf"
+  },
+  {
+    "id": "au-cur-58",
+    "title": "Master of Technology - Power Electronics and Drives",
+    "year": "2025",
+    "category": "Curriculums",
+    "level": "PG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/gDNcGndkzQiUQyhxem9wodvmYRsgPIZCnX0EgNQt.pdf"
+  },
+  {
+    "id": "au-cur-59",
+    "title": "Master of Technology - Very Large Scale Integration Design",
+    "year": "2025",
+    "category": "Curriculums",
+    "level": "PG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/K34buIVsCa72oqQP9lB6xSRo1x9YwXuyXEbTrClp.pdf"
+  },
+  {
+    "id": "au-cur-60",
+    "title": "Master of Computer Applications",
+    "year": "2025",
+    "category": "Curriculums",
+    "level": "PG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/iSBurxW59SoGNptRi6YBGO2dfy0uvj7SuKPkSBbk.pdf"
+  },
+  {
+    "id": "au-cur-61",
+    "title": "Master of Pharmacy - Pharmaceutical Analysis",
+    "year": "2025",
+    "category": "Curriculums",
+    "level": "PG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/AvJr33D1TASJhaxwLZwfsAAjuKjQ6xxl1hOiLKnC.pdf"
+  },
+  {
+    "id": "au-cur-62",
+    "title": "Master of Pharmacy - Pharmaceutics",
+    "year": "2025",
+    "category": "Curriculums",
+    "level": "PG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/YDE5qgDyjY3nlbC3xy76856G6g2iENQ0C1tNjaUu.pdf"
+  },
+  {
+    "id": "au-cur-63",
+    "title": "Master of Business Administration",
+    "year": "2025",
+    "category": "Curriculums",
+    "level": "PG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/78aY2pXxRkxwpNQgYPaxsu8sFPsO12XBoMrEidIt.pdf"
+  },
+  {
+    "id": "au-cur-64",
+    "title": "Master of Science - Forensic Science",
+    "year": "2025",
+    "category": "Curriculums",
+    "level": "PG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/w1EHPNVNUWFmMS7siC5u6BeOGSj2hdUSeeQnKSoy.pdf"
+  },
+  {
+    "id": "au-cur-65",
+    "title": "Master of Science - Cyber Security and Digital Forensics",
+    "year": "2025",
+    "category": "Curriculums",
+    "level": "PG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/ryN2pLp4NzQonJT7KAzf8eUmKUXznQB9RNbvlAGr.pdf"
+  },
+  {
+    "id": "au-cur-66",
+    "title": "Bachelor of Technology",
+    "year": "2024",
+    "category": "Regulations",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/ipVW2PIPbdFQgmIt5Cpn710HXmJfBCGNzUbXW9tX.pdf"
+  },
+  {
+    "id": "au-cur-67",
+    "title": "Master of Technology",
+    "year": "2024",
+    "category": "Regulations",
+    "level": "PG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/HF2RaCZQxOesXgLlwRy0fnriA4X0wNCMgDf9lBnp.pdf"
+  },
+  {
+    "id": "au-cur-68",
+    "title": "Master of Computer Applications",
+    "year": "2024",
+    "category": "Regulations",
+    "level": "PG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/a5hru1yuTzNzTtM1jYLJOSpokzRgwEC17SEvah9w.pdf"
+  },
+  {
+    "id": "au-cur-69",
+    "title": "Master of Business Administration",
+    "year": "2024",
+    "category": "Regulations",
+    "level": "PG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/0uyKYCygf4cY6HAGlM2FaDMAky6CUA5clLzvlu8Y.pdf"
+  },
+  {
+    "id": "au-cur-70",
+    "title": "Master of Business Administration Integrated",
+    "year": "2024",
+    "category": "Regulations",
+    "level": "PG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/iKRWtK0dmbOntIjgox2pr1R6crDm76CUVoPaSGPY.pdf"
+  },
+  {
+    "id": "au-cur-71",
+    "title": "Bachelor of Technology - Agricultural Engineering",
+    "year": "2024",
+    "category": "Curriculums",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/BkvTZmiCj1BVXfE06YDMNr9mWYEQZFTm9vOu9Zry.pdf"
+  },
+  {
+    "id": "au-cur-72",
+    "title": "Bachelor of Technology - Artificial Intelligence and Machine Learning",
+    "year": "2024",
+    "category": "Curriculums",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/sATso3c9oIoyHgsEnJdzTQYXCrJUVvcf2f467g6K.pdf"
+  },
+  {
+    "id": "au-cur-73",
+    "title": "Bachelor of Technology - Civil Engineering",
+    "year": "2024",
+    "category": "Curriculums",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/qpK2bOvWqzcYoi8QknhRhlhMXaJxehDAKS9fK1I6.pdf"
+  },
+  {
+    "id": "au-cur-74",
+    "title": "Bachelor of Technology - Computer Science and Engineering",
+    "year": "2024",
+    "category": "Curriculums",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/AAYaGqvsNdCaKnsL03wsxkqt4BcydhvtlbZ9xshX.pdf"
+  },
+  {
+    "id": "au-cur-75",
+    "title": "Bachelor of Technology - Computer Science and Engineering - Data Science",
+    "year": "2024",
+    "category": "Curriculums",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/IHKJWtvAXkQFJE2SqpEdb8fYadDh883ILvZ8vtxa.pdf"
+  },
+  {
+    "id": "au-cur-76",
+    "title": "Bachelor of Technology - Electrical and Electronics Engineering",
+    "year": "2024",
+    "category": "Curriculums",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/TUhog9eBRN9RA3B5bVRHrVH07mtaGxKq4LnZ3GI2.pdf"
+  },
+  {
+    "id": "au-cur-77",
+    "title": "Bachelor of Technology - Electronics and Communication Engineering",
+    "year": "2024",
+    "category": "Curriculums",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/OGh7cpkozLTUkZcVblf8xwylxSIqDoSsjiWUWxkP.pdf"
+  },
+  {
+    "id": "au-cur-78",
+    "title": "Bachelor of Technology - Information Technology",
+    "year": "2024",
+    "category": "Curriculums",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/0WvJfov8KUkJDS7rFXmc4QvNo22kbLTdOiZOXVZ5.pdf"
+  },
+  {
+    "id": "au-cur-79",
+    "title": "Bachelor of Technology - Mechanical Engineering",
+    "year": "2024",
+    "category": "Curriculums",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/doe4cGz89nHb7Eb8aoPKqQUnU4FVbPTYIsb0s8zl.pdf"
+  },
+  {
+    "id": "au-cur-80",
+    "title": "Bachelor of Technology - Mining Engineering",
+    "year": "2024",
+    "category": "Curriculums",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/QfzemIFtwbriYLVt61ydmL0v2YNrB8ZzqjIssB0n.pdf"
+  },
+  {
+    "id": "au-cur-81",
+    "title": "Bachelor of Technology - Petroleum Technology",
+    "year": "2024",
+    "category": "Curriculums",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/iUvu7eZS3sBH8VbjG9IfzKk8KFmJaKMI5GwLYchj.pdf"
+  },
+  {
+    "id": "au-cur-82",
+    "title": "Master of Technology - Structural Engineering",
+    "year": "2024",
+    "category": "Curriculums",
+    "level": "PG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/16zkNmdRwfro6urnF4XsCPpGW0yYzo6D7rylrA6v.pdf"
+  },
+  {
+    "id": "au-cur-83",
+    "title": "Master of Technology - Computer Science and Engineering",
+    "year": "2024",
+    "category": "Curriculums",
+    "level": "PG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/BFv6ETSmG4QaLf5dn3gdPMbk0oypdpaKUTjI04Y6.pdf"
+  },
+  {
+    "id": "au-cur-84",
+    "title": "Master of Technology - Thermal Engineering",
+    "year": "2024",
+    "category": "Curriculums",
+    "level": "PG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/ERy6VQNuVByed7YeXYf2jHNJqB1Wm32Poiku4q54.pdf"
+  },
+  {
+    "id": "au-cur-85",
+    "title": "Master of Technology - Power Electronics and Drives",
+    "year": "2024",
+    "category": "Curriculums",
+    "level": "PG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/lYs3Qc9q9REAJrkgkVpaMXV882nGUgMLJhlDPxAk.pdf"
+  },
+  {
+    "id": "au-cur-86",
+    "title": "Master of Technology - Very Large Scale Integration Design",
+    "year": "2024",
+    "category": "Curriculums",
+    "level": "PG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/z5N16eSG8AYHsEZsj7vP5wjyjYfxFHZfMlEgIU9h.pdf"
+  },
+  {
+    "id": "au-cur-87",
+    "title": "Master of Computer Applications",
+    "year": "2024",
+    "category": "Curriculums",
+    "level": "PG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/Imz2GuP5PMsqyRoZNLRbkRZmxOJefYVY2ifpwjEt.pdf"
+  },
+  {
+    "id": "au-cur-88",
+    "title": "Master of Business Administration",
+    "year": "2024",
+    "category": "Curriculums",
+    "level": "PG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/b49P6L3GnNGSvUfoubXoVi2FIxKx12VNq7grKIOZ.pdf"
+  },
+  {
+    "id": "au-cur-89",
+    "title": "Master of Business Administration Integrated",
+    "year": "2024",
+    "category": "Curriculums",
+    "level": "PG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/XZJD60rqJkxOyt2cHRcRBotLP8xNRgi0cLujOkpc.pdf"
+  },
+  {
+    "id": "au-cur-90",
+    "title": "Bachelor of Technology",
+    "year": "AR23",
+    "category": "Regulations",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/uploads/page_section_attributes/Ms25cR6OjeuQ3u35GrGvzpNI09zFY7YrkQN9UflC.pdf"
+  },
+  {
+    "id": "au-cur-91",
+    "title": "Bachelor of Technology - Agricultural Engineering",
+    "year": "AR23",
+    "category": "Curriculums",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/frontend/assets/pdf/ar23-age-syllabus.pdf"
+  },
+  {
+    "id": "au-cur-92",
+    "title": "Bachelor of Technology - Civil Engineering",
+    "year": "AR23",
+    "category": "Curriculums",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/frontend/assets/pdf/ar23-ce-syllabus.pdf"
+  },
+  {
+    "id": "au-cur-93",
+    "title": "Bachelor of Technology - Computer Science and Engineering",
+    "year": "AR23",
+    "category": "Curriculums",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/frontend/assets/pdf/ar23-cse-syllabus.pdf"
+  },
+  {
+    "id": "au-cur-94",
+    "title": "Bachelor of Technology - Computer Science and Engineering - Data Science",
+    "year": "AR23",
+    "category": "Curriculums",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/frontend/assets/pdf/ar23-cse(ds)-syllabus-15-04-2026.pdf"
+  },
+  {
+    "id": "au-cur-95",
+    "title": "Bachelor of Technology - Electrical and Electronics Engineering",
+    "year": "AR23",
+    "category": "Curriculums",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/frontend/assets/pdf/ar23-eee-syllabus.pdf"
+  },
+  {
+    "id": "au-cur-96",
+    "title": "Bachelor of Technology - Mechanical Engineering",
+    "year": "AR23",
+    "category": "Curriculums",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/frontend/assets/pdf/ar23-me-syllabus-rv-fv2-13-04-26.pdf"
+  },
+  {
+    "id": "au-cur-97",
+    "title": "Bachelor of Technology - Electronics and Communication Engineering",
+    "year": "AR23",
+    "category": "Curriculums",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/frontend/assets/pdf/ar23-ece-syllabus.pdf"
+  },
+  {
+    "id": "au-cur-98",
+    "title": "Bachelor of Technology - Mining Engineering",
+    "year": "AR23",
+    "category": "Curriculums",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/frontend/assets/pdf/ar23-min.e-syllabus-14-04-2026.pdf"
+  },
+  {
+    "id": "au-cur-99",
+    "title": "Bachelor of Technology - Petroleum Technology",
+    "year": "AR23",
+    "category": "Curriculums",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/frontend/assets/pdf/ar23-pt-syllabus-14-04-2026.pdf"
+  },
+  {
+    "id": "au-cur-100",
+    "title": "Bachelor of Technology - Artificial Intelligence and Machine Learning",
+    "year": "AR23",
+    "category": "Curriculums",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/frontend/assets/pdf/ar23-aiml-syllabus.pdf"
+  },
+  {
+    "id": "au-cur-101",
+    "title": "Bachelor of Technology - Information Technology",
+    "year": "AR23",
+    "category": "Curriculums",
+    "level": "UG",
+    "pdfUrl": "https://www.adityauniversity.in/public/frontend/assets/pdf/ar23-it-syllabus.pdf"
+  }
+]
