@@ -3,6 +3,9 @@ import {
   ChevronLeft,
   ChevronRight,
   FileSearch,
+  Github,
+  Linkedin,
+  Mail,
   Sparkles,
 } from 'lucide-react';
 import { fetchPapers, reportBrokenPaper } from './api/papersApi';
@@ -361,8 +364,48 @@ export default function App() {
         )}
       </main>
 
-      <footer className="border-t border-slate-200/80 dark:border-slate-800/80 py-5 text-center text-xs text-slate-500 dark:text-slate-400">
-        AU PaperHub · Built for Aditya University (Surampalem) Students
+      <footer className="border-t border-slate-200/80 dark:border-slate-800/80 bg-white/60 dark:bg-slate-950/60 py-6 px-4">
+        <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500 dark:text-slate-400">
+          <div className="text-center sm:text-left space-y-1">
+            <p className="font-semibold text-slate-700 dark:text-slate-300">
+              AU PaperHub · Built for Aditya University (Surampalem) Students
+            </p>
+            <p>
+              Developed by{' '}
+              <span className="font-bold text-slate-900 dark:text-white">
+                Bhanu Teja Gudi
+              </span>
+            </p>
+          </div>
+
+          <div className="flex flex-wrap items-center justify-center gap-2">
+            <a
+              href="mailto:Bhanuteja856@gmail.com"
+              className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-200 hover:border-indigo-400 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors"
+            >
+              <Mail className="h-3.5 w-3.5" />
+              <span>Bhanuteja856@gmail.com</span>
+            </a>
+            <a
+              href="https://github.com/Bhanuteja856"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-200 hover:border-indigo-400 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors"
+            >
+              <Github className="h-3.5 w-3.5" />
+              <span>GitHub</span>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/bhanu-teja-gudi-2ab904334/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-200 hover:border-indigo-400 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors"
+            >
+              <Linkedin className="h-3.5 w-3.5" />
+              <span>LinkedIn</span>
+            </a>
+          </div>
+        </div>
       </footer>
 
       {/* Modals & Drawers */}
