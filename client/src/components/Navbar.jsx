@@ -1,11 +1,10 @@
-import { BookOpen, Bookmark, FileText, GraduationCap, Moon, Plus, Sun } from 'lucide-react';
+import { BookOpen, Bookmark, FileText, GraduationCap, Moon, Sun } from 'lucide-react';
 
 export default function Navbar({
   darkMode,
   onToggleDarkMode,
   savedCount,
   onOpenTray,
-  onOpenContribute,
   activeSection,
   onChangeSection,
 }) {
@@ -62,16 +61,6 @@ export default function Navbar({
 
         {/* Actions */}
         <div className="flex items-center gap-2 shrink-0">
-          <button
-            type="button"
-            onClick={onOpenContribute}
-            className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-sm font-semibold text-slate-700 dark:text-slate-200 bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 transition-colors"
-            title="Contribute a Question Paper"
-          >
-            <Plus className="h-4 w-4" />
-            <span className="hidden md:inline">Add Paper</span>
-          </button>
-
           <button
             type="button"
             onClick={onOpenTray}
