@@ -16,9 +16,10 @@ const VALID_TYPES = ['Model Paper', 'PYQ - Regular', 'PYQ - Supplementary'];
 // GET /api/papers
 router.get('/', async (req, res, next) => {
   try {
-    const { q, program, branch, semester, regulation, type, page, limit } = req.query;
+    const { q, institution, program, branch, semester, regulation, type, page, limit } = req.query;
     const result = await listPapers({
       q,
+      institution,
       program,
       branch,
       semester,
@@ -72,7 +73,7 @@ router.get('/:id', async (req, res, next) => {
 // POST /api/papers
 router.post('/', async (req, res, next) => {
   try {
-    const { title, shortName, subjectCode, program, branch, semester, regulation, type, examDate, pdfUrl } =
+    const { title, shortName, subjectCode, institution, program, branch, semester, regulation, type, examDate, pdfUrl } =
       req.body || {};
 
     if (!title || !subjectCode || !branch || !semester || !regulation || !type || !examDate || !pdfUrl) {
@@ -111,6 +112,7 @@ router.post('/', async (req, res, next) => {
       title,
       shortName,
       subjectCode,
+      institution: institution === 'AEC' ? 'AEC' : 'AU',
       program: prog,
       branch,
       semester,

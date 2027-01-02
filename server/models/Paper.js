@@ -18,6 +18,12 @@ const paperSchema = new mongoose.Schema(
       trim: true,
       uppercase: true,
     },
+    institution: {
+      type: String,
+      enum: ['AU', 'AEC'],
+      default: 'AU',
+      index: true,
+    },
     program: {
       type: String,
       required: true,

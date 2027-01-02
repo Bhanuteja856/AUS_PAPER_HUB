@@ -16,6 +16,7 @@ import Navbar from './components/Navbar';
 import PaperCard from './components/PaperCard';
 import PdfPreviewModal from './components/PdfPreviewModal';
 import SearchAndFilters from './components/SearchAndFilters';
+import { AEC_REGULATIONS, AU_REGULATIONS } from './constants/filters';
 
 const SAVED_STORAGE_KEY = 'au_paperhub_saved';
 const THEME_STORAGE_KEY = 'au_paperhub_theme';
@@ -95,8 +96,16 @@ export default function App() {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState('');
 
-  // Active top-level section ('papers' | 'curriculum')
-  const [activeSection, setActiveSection] = useState('papers');
+  // Active top-level section ('au' | 'aec' | 'curriculum')
+  const [activeSection, setActiveSection] = useState('au');
+
+  const handleSectionChange = (section) => {
+    setActiveSection(section);
+    if (section === 'au' || section === 'aec') {
+      setFilters((prev) => ({ ...prev, regulation: '' }));
+      setPage(1);
+    }
+  };
 
   // Modals & Drawers
   const [previewPaper, setPreviewPaper] = useState(null);
@@ -112,11 +121,13 @@ export default function App() {
   }, []);
 
   const loadPapers = useCallback(async () => {
+    if (activeSection === 'curriculum') return;
     setLoading(true);
     setError('');
     try {
       const data = await fetchPapers({
         q: debouncedQuery,
+        institution: activeSection === 'aec' ? 'AEC' : 'AU',
         ...filters,
         page,
         limit: 12,
@@ -130,7 +141,7 @@ export default function App() {
     } finally {
       setLoading(false);
     }
-  }, [debouncedQuery, filters, page]);
+  }, [activeSection, debouncedQuery, filters, page]);
 
   useEffect(() => {
     loadPapers();
@@ -200,32 +211,43 @@ export default function App() {
         onOpenTray={() => setTrayOpen(true)}
         onOpenContribute={() => setContributeOpen(true)}
         activeSection={activeSection}
-        onChangeSection={setActiveSection}
+        onChangeSection={handleSectionChange}
       />
 
       {/* Mobile Section Switcher */}
-      <div className="md:hidden border-b border-slate-200/80 dark:border-slate-800/80 bg-white/80 dark:bg-slate-950/80 px-4 py-2 flex gap-2">
+      <div className="md:hidden border-b border-slate-200/80 dark:border-slate-800/80 bg-white/80 dark:bg-slate-950/80 px-3 py-2 flex gap-1.5">
         <button
           type="button"
-          onClick={() => setActiveSection('papers')}
-          className={`flex-1 py-2 rounded-xl text-xs font-semibold transition-all ${
-            activeSection === 'papers'
+          onClick={() => handleSectionChange('au')}
+          className={`flex-1 py-2 px-2 rounded-xl text-xs font-semibold transition-all ${
+            activeSection === 'au'
               ? 'bg-indigo-600 text-white shadow-sm'
               : 'bg-slate-100 dark:bg-slate-900 text-slate-600 dark:text-slate-300'
           }`}
         >
-          Question Papers
+          AU Papers
         </button>
         <button
           type="button"
-          onClick={() => setActiveSection('curriculum')}
-          className={`flex-1 py-2 rounded-xl text-xs font-semibold transition-all ${
+          onClick={() => handleSectionChange('aec')}
+          className={`flex-1 py-2 px-2 rounded-xl text-xs font-semibold transition-all ${
+            activeSection === 'aec'
+              ? 'bg-orange-600 text-white shadow-sm'
+              : 'bg-slate-100 dark:bg-slate-900 text-slate-600 dark:text-slate-300'
+          }`}
+        >
+          AEC Papers
+        </button>
+        <button
+          type="button"
+          onClick={() => handleSectionChange('curriculum')}
+          className={`flex-1 py-2 px-2 rounded-xl text-xs font-semibold transition-all ${
             activeSection === 'curriculum'
               ? 'bg-indigo-600 text-white shadow-sm'
               : 'bg-slate-100 dark:bg-slate-900 text-slate-600 dark:text-slate-300'
           }`}
         >
-          Curriculum (2024–2026)
+          Curriculum
         </button>
       </div>
 
@@ -237,12 +259,22 @@ export default function App() {
         {/* Hero Banner */}
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
           <div>
-            <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold bg-indigo-50 dark:bg-indigo-950/70 text-indigo-700 dark:text-indigo-300 border border-indigo-200/70 dark:border-indigo-800/70 mb-2">
+            <div
+              className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold border mb-2 ${
+                activeSection === 'aec'
+                  ? 'bg-orange-50 dark:bg-orange-950/70 text-orange-700 dark:text-orange-300 border-orange-200/70 dark:border-orange-800/70'
+                  : 'bg-indigo-50 dark:bg-indigo-950/70 text-indigo-700 dark:text-indigo-300 border-indigo-200/70 dark:border-indigo-800/70'
+              }`}
+            >
               <Sparkles className="h-3.5 w-3.5" />
-              Fast Exam Prep for Aditya University
+              {activeSection === 'aec'
+                ? 'Aditya Engineering College (AEC) · AR23 & AR20'
+                : 'Fast Exam Prep for Aditya University'}
             </div>
             <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white">
-              Find Model Papers & PYQs in Seconds
+              {activeSection === 'aec'
+                ? 'AEC Old & Model Question Papers (AR23 / AR20)'
+                : 'Find Model Papers & PYQs in Seconds'}
             </h2>
           </div>
         </div>
@@ -256,6 +288,7 @@ export default function App() {
           onResetFilters={handleResetFilters}
           activeFilterCount={activeFilterCount}
           totalResults={pagination.total}
+          regulationsList={activeSection === 'aec' ? AEC_REGULATIONS : AU_REGULATIONS}
         />
 
         {/* Error Banner */}

@@ -49,12 +49,13 @@ function isMongoConnected() {
   return mongoose.connection.readyState === 1;
 }
 
-async function listPapers({ q, program, branch, semester, regulation, type, page = 1, limit = 12 }) {
+async function listPapers({ q, institution, program, branch, semester, regulation, type, page = 1, limit = 12 }) {
   const pageNum = Math.max(1, parseInt(page, 10) || 1);
   const limitNum = Math.min(50, Math.max(1, parseInt(limit, 10) || 12));
 
   if (isMongoConnected()) {
     const filter = {};
+    if (institution) filter.institution = institution;
     if (program) filter.program = program;
     if (branch) filter.branch = branch;
     if (semester) filter.semester = semester;
@@ -93,6 +94,7 @@ async function listPapers({ q, program, branch, semester, regulation, type, page
   // Local JSON fallback
   const all = readLocalPapers();
   const filtered = all.filter((p) => {
+    if (institution && (p.institution || 'AU') !== institution) return false;
     if (program && p.program !== program) return false;
     if (branch && p.branch !== branch) return false;
     if (semester && p.semester !== semester) return false;
@@ -132,6 +134,7 @@ async function createPaper(payload) {
     title: String(payload.title || '').trim(),
     shortName: String(payload.shortName || '').trim(),
     subjectCode: String(payload.subjectCode || '').trim().toUpperCase(),
+    institution: payload.institution === 'AEC' ? 'AEC' : 'AU',
     program: payload.program || 'B.Tech',
     branch: payload.branch,
     semester: payload.semester,

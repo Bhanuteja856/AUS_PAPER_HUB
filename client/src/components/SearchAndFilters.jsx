@@ -45,6 +45,7 @@ export default function SearchAndFilters({
   onResetFilters,
   activeFilterCount,
   totalResults,
+  regulationsList = REGULATIONS,
 }) {
   const [filtersOpen, setFiltersOpen] = useState(true);
   return (
@@ -138,7 +139,7 @@ export default function SearchAndFilters({
           />
           <FilterRow
             label="Regulation"
-            options={REGULATIONS}
+            options={regulationsList}
             value={filters.regulation}
             onChange={(val) => onFilterChange('regulation', val)}
           />
