@@ -47,7 +47,7 @@ export default function SearchAndFilters({
   totalResults,
   regulationsList = REGULATIONS,
 }) {
-  const [filtersOpen, setFiltersOpen] = useState(true);
+  const [filtersOpen, setFiltersOpen] = useState(false);
   return (
     <section className="space-y-4">
       {/* Search Bar */}
@@ -74,8 +74,17 @@ export default function SearchAndFilters({
 
       {/* Filter Chips Card */}
       <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white/70 dark:bg-slate-900/60 p-3.5 sm:p-4 space-y-2.5 shadow-sm">
-        <div className="flex flex-wrap items-center justify-between gap-2 pb-1 border-b border-slate-100 dark:border-slate-800/80">
-          <div className="flex items-center gap-2 text-xs font-semibold text-slate-600 dark:text-slate-300">
+        <div
+          className={`flex flex-wrap items-center justify-between gap-2 ${
+            filtersOpen ? 'pb-2 border-b border-slate-100 dark:border-slate-800/80' : ''
+          }`}
+        >
+          <button
+            type="button"
+            onClick={() => setFiltersOpen((o) => !o)}
+            aria-expanded={filtersOpen}
+            className="inline-flex items-center gap-2 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors py-1"
+          >
             <SlidersHorizontal className="h-3.5 w-3.5 text-indigo-600 dark:text-indigo-400" />
             <span>Quick Filters</span>
             {activeFilterCount > 0 && (
@@ -83,7 +92,12 @@ export default function SearchAndFilters({
                 {activeFilterCount} active
               </span>
             )}
-          </div>
+            {filtersOpen ? (
+              <ChevronUp className="h-4 w-4 text-slate-400" />
+            ) : (
+              <ChevronDown className="h-4 w-4 text-slate-400" />
+            )}
+          </button>
 
           <div className="flex items-center gap-2.5">
             <span className="text-xs text-slate-500 dark:text-slate-400">
@@ -99,26 +113,11 @@ export default function SearchAndFilters({
                 Reset
               </button>
             )}
-            <button
-              type="button"
-              onClick={() => setFiltersOpen((o) => !o)}
-              aria-expanded={filtersOpen}
-              className="sm:hidden inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-xs font-semibold text-slate-700 dark:text-slate-200 bg-slate-100 dark:bg-slate-800"
-            >
-              {filtersOpen ? (
-                <>
-                  Hide <ChevronUp className="h-3.5 w-3.5" />
-                </>
-              ) : (
-                <>
-                  Show <ChevronDown className="h-3.5 w-3.5" />
-                </>
-              )}
-            </button>
           </div>
         </div>
 
-        <div className={`${filtersOpen ? 'block' : 'hidden sm:block'} space-y-2`}>
+        {filtersOpen && (
+          <div className="space-y-2 pt-1">
           <FilterRow
             label="Program"
             options={PROGRAMS}
@@ -149,7 +148,8 @@ export default function SearchAndFilters({
             value={filters.type}
             onChange={(val) => onFilterChange('type', val)}
           />
-        </div>
+          </div>
+        )}
       </div>
     </section>
   );
